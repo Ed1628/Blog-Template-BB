@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../assets/css/index.css" />
+  <title>Blog Bianca 2026</title>
+</head>
+
+<body>
+  <h1 style="text-align: center;">Blog Bianca 2026</h1>
+
+  <header-component img-src="../media/images/Wallpaper-Bianca.jpg"></header-component>
+
+  <navigation-component></navigation-component>
+
+  <!-- IMPORTANTE: usa un div/section come container (va bene anche main) -->
+  <main id="blog-container"></main>
+  <sidebar-component></sidebar-component>
+  <categories-list src="./../data/data.json"></categories-list>
+  <footer-component></footer-component>
+
+  <!-- Se vuoi farlo apparire subito va bene qui -->
+  <popup-policy></popup-policy>
+
+  <!-- Carica i Web Components DOPO l'HTML -->
+  <script type="module" src="../assets/js/components.js"></script>
+  <script type="module" src="../assets/js/blog-list.js"></script>
+</body>
+</html>

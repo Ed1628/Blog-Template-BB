@@ -1,0 +1,143 @@
+{
+  "articles": [
+    {
+      "id": 1,
+      "slug": "come-adottare",
+      "title": "Benvenuti nel mio Blog",
+      "author": "Bianca Franz",
+      "date": "11/03/2026",
+      "image": "../media/images/IMG-20250217-WA0002.jpg",
+      "category": "Guide",
+      "content": "Adottare un animale è un gesto di grande amore e responsabilità. In questo articolo, ti guideremo attraverso i passaggi fondamentali per adottare un cane o un gatto, dalle considerazioni iniziali alla scelta del rifugio giusto, fino all'inserimento del nuovo amico nella tua famiglia."
+    },
+    {
+      "id": 2,
+      "slug": "cani-e-gatti",
+      "title": "Cani e gatti: convivenza pacifica",
+      "author": "Luisa Bianchi",
+      "date": "2026-04-15",
+      "image": "../media/images/IMG-20250217-WA0003.jpg",
+      "category": "Consigli",
+      "content": "La convivenza tra cani e gatti può essere armoniosa se gestita correttamente. In questo articolo, esploreremo strategie e consigli pratici per favorire una convivenza pacifica tra i tuoi amici a quattro zampe."
+    },
+    {
+      "id": 3,
+      "slug": "alimentazione-cani",
+      "title": "Alimentazione per cani: cosa sapere",
+      "author": "Giovanni Verdi",
+      "date": "2026-05-20",
+      "image": "../media/images/logo-bianca-4.png",
+      "category": "Salute",
+      "content": "Testo completo dell'articolo..."
+    },
+    {
+      "id": 4,
+      "slug": "gatti-e-giardino",
+      "title": "Gatti e giardino: come proteggere le piante",
+      "author": "Sara Neri",
+      "date": "2026-06-10",
+      "image": "../media/images/logo-bianca-4.png",
+      "category": "Consigli",
+      "content": "Testo completo dell'articolo..."
+    },
+    {
+      "id": 5,
+      "slug": "cani-e-bambini",
+      "title": "Cani e bambini: una convivenza felice",
+      "author": "Francesca Rossi",
+      "date": "2026-07-05",
+      "image": "../media/images/logo-bianca-4.png",
+      "category": "Guide",
+      "content": "Testo completo dell'articolo..."
+    },
+  {
+      "id": 6,
+      "slug": "La mia giornata tipo",
+      "title": "Cani e bambini: una convivenza felice",
+      "author": "Francesca Rossi",
+      "date": "2026-07-05",
+      "image": "../media/images/logo-bianca-4.png",
+      "category": "Guide",
+      "content": "Testo completo dell'articolo..."
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Guide",
+      "slug": "guide"
+    },
+    {
+      "id": 2,
+      "name": "Consigli",
+      "slug": "consigli"
+    },
+    {
+      "id": 3,
+      "name": "Salute",
+      "slug": "salute"
+    },
+    {
+      "id": 4,
+      "name": "Storie",
+      "slug": "storie"
+    },
+    {
+      "id": 5,
+      "name": "Natura",
+      "slug": "natura"
+    }
+  ],
+  "gallery": [
+    {
+      "id": 1,
+      "image": "../media/images/IMG-20250217-WA0002.jpg",
+      "caption": "Cane adottato"
+    },
+    {
+      "id": 2,
+      "image": "../media/images/IMG-20250217-WA0003.jpg",
+      "caption": "Gatto adottato"
+    },
+    {
+      "id": 3,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 4,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 5,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 6,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 7,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 8,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 9,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    },
+    {
+      "id": 10,
+      "image": "../media/images/logo-bianca-4.png",
+      "caption": "Logo del blog"
+    }
+  ]
+}
